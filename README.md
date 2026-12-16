@@ -6,7 +6,7 @@
   </p>
   <p>
     <code>🐼 Born 2003.02</code>
-    <code>📍 Now Base in ChangChun.</code>
+    <code>📍 Based in Changchun.</code>
   </p>
 </div>
 

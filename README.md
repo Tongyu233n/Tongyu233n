@@ -43,6 +43,7 @@
 ### 💻 Connect With Me
 - 📺 BiliBili : `喵喵种子芽`
 - 📫 E-mail : `1102042053@qq.com`
+- 📫 Wechat : `lhlwdxb`
 
 
 

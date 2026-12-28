@@ -23,9 +23,9 @@
 
 ### 🛠️ Featured Projects
 
+- [Flower-mall](https://github.com/Tongyu233n/Flower-mall) — 花语轩线上花店，支持花束秒杀、节日抢券与订单跟踪（Spring Boot · Vue 3 · Redis · RabbitMQ）
 - [ForgeFlow-ERP](https://github.com/Tongyu233n/ForgeFlow-ERP) — 面向中小制造企业的生产供应链 ERP：多级 BOM、MRP、库存预占与批次追溯（Java 17 · Spring Boot · Vue 3）
 - [JoyCity](https://github.com/Tongyu233n/JoyCity) — 悦享同城：智能化城市生活服务平台（Vue · Java）
-- [Flower-mall](https://github.com/Tongyu233n/Flower-mall) — 花语轩线上花店，支持花束秒杀、节日抢券与订单跟踪（Spring Boot · Vue 3 · Redis · RabbitMQ）
 - [Christmas-Tree-3D](https://github.com/Tongyu233n/Christmas-Tree-3D) — 手势控制的 3D 圣诞树，含 12 个互动彩蛋（Three.js · MediaPipe）
 - 更多项目见 [GitHub 仓库](https://github.com/Tongyu233n?tab=repositories)
 
